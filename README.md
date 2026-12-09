@@ -1,12 +1,17 @@
-# Projeto Banco de Dados – Oficina Mecânica
+# 🔧 Banco de Dados: Oficina Mecânica
 
-Este projeto tem como objetivo a modelagem e implementação de um banco de dados relacional para o contexto de uma oficina mecânica.
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## Contexto
-O sistema foi projetado para controlar clientes, veículos, mecânicos, ordens de serviço e os serviços executados em cada ordem.
+Modelagem e implementação de um **banco de dados relacional** para uma oficina mecânica, desafio do bootcamp da **DIO**.
 
-## Modelo Lógico
-O modelo relacional contempla as seguintes entidades:
+## 📌 Contexto
+
+O sistema controla clientes, veículos, mecânicos, ordens de serviço e os serviços executados em cada ordem.
+
+## 🧩 Modelo lógico
+
+Entidades:
+
 - Cliente
 - Veículo
 - Mecânico
@@ -14,17 +19,33 @@ O modelo relacional contempla as seguintes entidades:
 - Serviço
 - Item de Ordem de Serviço
 
-Os relacionamentos foram implementados por meio de chaves estrangeiras, garantindo integridade referencial.
+Os relacionamentos usam chaves estrangeiras para garantir a integridade referencial.
 
-## Implementação
-O banco foi criado utilizando SQL padrão, com scripts para:
-- Criação das tabelas
-- Inserção de dados para testes
-- Execução de consultas SQL com SELECT, WHERE, ORDER BY, HAVING, JOIN e atributos derivados
+## 📂 Scripts
 
-## Consultas
-As consultas desenvolvidas permitem:
-- Visualização de clientes e veículos
-- Acompanhamento de ordens de serviço
-- Cálculo de valores totais
-- Análise de serviços executados
+| Arquivo | Conteúdo |
+| --- | --- |
+| `script.sql` | Criação do banco e das tabelas |
+| `insert.sql` | Dados de teste |
+| `selects.sql` | Consultas com `SELECT`, `WHERE`, `ORDER BY`, `HAVING`, `JOIN` e atributos derivados |
+
+## ▶️ Como executar
+
+Em um servidor MySQL (ou MariaDB), rode os scripts nesta ordem:
+
+```bash
+mysql -u root -p < script.sql
+mysql -u root -p < insert.sql
+mysql -u root -p < selects.sql
+```
+
+## 🔎 Perguntas que as consultas respondem
+
+- Quais clientes e veículos estão cadastrados?
+- Qual a situação de cada ordem de serviço?
+- Qual o valor total de cada ordem?
+- Quais serviços são mais executados?
+
+---
+
+Feito com :black_heart: por [Ricardo Miliotte](https://www.linkedin.com/in/ricardo-miliotte/)
